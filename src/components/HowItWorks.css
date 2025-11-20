@@ -1,0 +1,123 @@
+.how-it-works {
+  background-color: white;
+  padding: 100px 20px;
+}
+
+.steps-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.step-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.step-card {
+  background: linear-gradient(135deg, var(--frosted-blue) 0%, var(--light-cyan) 100%);
+  border-radius: 20px;
+  padding: 40px 30px;
+  text-align: center;
+  width: 240px;
+  position: relative;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 119, 182, 0.1);
+}
+
+.step-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 35px rgba(0, 180, 216, 0.25);
+}
+
+.step-number {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 40px;
+  background: var(--turquoise);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 15px rgba(0, 180, 216, 0.4);
+}
+
+.step-icon {
+  font-size: 3.5rem;
+  margin: 20px 0;
+}
+
+.step-card h3 {
+  color: var(--primary-blue);
+  margin-bottom: 12px;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.step-card p {
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.step-connector {
+  font-size: 2.5rem;
+  color: var(--turquoise);
+  font-weight: bold;
+  animation: slideRight 1.5s ease-in-out infinite;
+}
+
+@keyframes slideRight {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(10px);
+  }
+}
+
+@media (max-width: 1200px) {
+  .steps-container {
+    flex-direction: column;
+  }
+
+  .step-wrapper {
+    flex-direction: column;
+  }
+
+  .step-connector {
+    transform: rotate(90deg);
+    animation: slideDown 1.5s ease-in-out infinite;
+  }
+
+  @keyframes slideDown {
+    0%, 100% {
+      transform: rotate(90deg) translateX(0);
+    }
+    50% {
+      transform: rotate(90deg) translateX(10px);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .how-it-works {
+    padding: 60px 20px;
+  }
+
+  .step-card {
+    width: 100%;
+    max-width: 300px;
+  }
+}

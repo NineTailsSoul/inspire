@@ -1,0 +1,117 @@
+.components {
+  background: linear-gradient(180deg, var(--light-cyan) 0%, var(--frosted-blue) 100%);
+  padding: 100px 20px;
+}
+
+.components-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.component-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 119, 182, 0.1);
+  border: 3px solid transparent;
+}
+
+.component-card:hover {
+  border-color: var(--turquoise);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 180, 216, 0.2);
+}
+
+.component-card.expanded {
+  border-color: var(--primary-blue);
+  box-shadow: 0 12px 40px rgba(0, 119, 182, 0.25);
+}
+
+.component-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.component-icon {
+  font-size: 2.5rem;
+  flex-shrink: 0;
+}
+
+.component-header h3 {
+  color: var(--primary-blue);
+  font-weight: 700;
+  flex-grow: 1;
+  font-size: 1.25rem;
+}
+
+.expand-indicator {
+  width: 30px;
+  height: 30px;
+  background: var(--turquoise);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.component-description {
+  color: var(--text-dark);
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.component-specs {
+  list-style: none;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 2px solid var(--frosted-blue);
+  animation: fadeIn 0.3s ease;
+}
+
+.component-specs li {
+  padding: 10px 0;
+  padding-left: 30px;
+  position: relative;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.component-specs li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--turquoise);
+  font-size: 1.2rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .components {
+    padding: 60px 20px;
+  }
+
+  .components-grid {
+    grid-template-columns: 1fr;
+  }
+}

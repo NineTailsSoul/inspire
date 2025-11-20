@@ -1,0 +1,144 @@
+.code-logic {
+  background: linear-gradient(180deg, var(--frosted-blue) 0%, var(--light-cyan) 100%);
+  padding: 100px 20px;
+}
+
+.logic-flow {
+  max-width: 800px;
+  margin: 0 auto 60px;
+}
+
+.logic-step {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  box-shadow: 0 4px 20px rgba(0, 119, 182, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.logic-step:hover {
+  transform: translateX(10px);
+  box-shadow: 0 8px 30px rgba(0, 180, 216, 0.2);
+}
+
+.logic-icon {
+  font-size: 3rem;
+  flex-shrink: 0;
+  width: 70px;
+  height: 70px;
+  background: var(--frosted-blue);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logic-content {
+  flex-grow: 1;
+}
+
+.logic-content h3 {
+  color: var(--primary-blue);
+  margin-bottom: 8px;
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+.logic-content p {
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.logic-arrow {
+  font-size: 2.5rem;
+  color: var(--turquoise);
+  text-align: center;
+  margin: 10px 0;
+  animation: bounceDown 1.5s ease-in-out infinite;
+}
+
+@keyframes bounceDown {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+}
+
+.code-snippet {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #1e1e1e;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+.code-header {
+  background: #2d2d2d;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.code-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.code-dot.red {
+  background: #ff5f56;
+}
+
+.code-dot.yellow {
+  background: #ffbd2e;
+}
+
+.code-dot.green {
+  background: #27c93f;
+}
+
+.code-title {
+  color: #a0a0a0;
+  font-size: 0.9rem;
+  margin-left: 10px;
+  font-weight: 600;
+}
+
+.code-content {
+  padding: 30px;
+  margin: 0;
+  color: #d4d4d4;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+  .code-logic {
+    padding: 60px 20px;
+  }
+
+  .logic-step {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .logic-step:hover {
+    transform: translateY(-5px);
+  }
+
+  .code-content {
+    font-size: 0.85rem;
+    padding: 20px;
+  }
+}

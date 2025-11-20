@@ -1,0 +1,72 @@
+.advantages {
+  background: white;
+  padding: 100px 20px;
+}
+
+.advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.advantage-card {
+  background: linear-gradient(135deg, var(--light-cyan) 0%, var(--frosted-blue) 100%);
+  border-radius: 20px;
+  padding: 35px 25px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 119, 182, 0.1);
+  border: 3px solid transparent;
+}
+
+.advantage-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  border-color: var(--turquoise);
+  box-shadow: 0 12px 35px rgba(0, 180, 216, 0.25);
+}
+
+.advantage-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  display: inline-block;
+  animation: float 3s ease-in-out infinite;
+}
+
+.advantage-card:nth-child(even) .advantage-icon {
+  animation-delay: 1s;
+}
+
+.advantage-card h3 {
+  color: var(--primary-blue);
+  margin-bottom: 12px;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.advantage-card p {
+  color: var(--text-dark);
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (max-width: 768px) {
+  .advantages {
+    padding: 60px 20px;
+  }
+
+  .advantages-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+}
